@@ -11,7 +11,7 @@ Viña del Mar, Chile · English B2–C1
 
 **Stack:** Python · Go · TypeScript · Claude API · MCP · n8n · Zabbix · Grafana · Neo4j · SNMP · Linux · Docker · AWS · PostgreSQL
 
-**Proyecto destacado:** [Compras Transparentes](https://github.com/josefuentes54/compras-transparentes-cl), dashboard open source de compras públicas de Chile (Next.js, PostgreSQL).
+**Proyecto destacado:** [Compras Transparentes](https://github.com/josefuentes54/compras-transparentes-cl), dashboard open source de compras públicas de Chile sobre la API de Mercado Público (Next.js, TypeScript).
 
 [LinkedIn](https://www.linkedin.com/in/jose-ignacio-fuos) · [Portafolio](https://josefuentes54.github.io/portfolio)
 
